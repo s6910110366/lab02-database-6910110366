@@ -71,7 +71,7 @@ INSERT INTO order_items (order_id, product_id, quantity, unit_price) VALUES
 
 --UPDATE
 
-UPDATE products SET price = WHERE id = 2;
+UPDATE products SET price = 2500.00 WHERE id = 2;
 SELECT id, name. price FROM products WHERE id =2;
 
 
